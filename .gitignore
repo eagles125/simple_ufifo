@@ -1,0 +1,10 @@
+build/
+-p/
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.log
